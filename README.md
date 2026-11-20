@@ -125,6 +125,6 @@ Not automated. There's no `certbot` Apache plugin in nixpkgs, so provisioning ce
 # Release
 
 ```
-./step-git-tag.sh 8.5.12
+./step-git-tag.sh 8.5.13-1
 git push --tags
 ```
